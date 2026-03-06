@@ -1,0 +1,41 @@
+Juvenile felony count = 0: -0.6000000000000014
+Juvenile felony count = 1: 1.5960396039603941
+Juvenile felony count = 2: -0.15247524752475233
+Juvenile felony count >= 3: 0.8396039603960397
+Juvenile misdemeanor count = 0: -0.02574257425742843
+Juvenile misdemeanor count = 1: 1.0158415841584159
+Juvenile misdemeanor count = 2: 0.9108910891089106
+Juvenile misdemeanor count >= 3: -0.2178217821782178
+Juvenile other offense count = 0: -1.6970297029703003
+Juvenile other offense count = 1: 2.6930693069306897
+Juvenile other offense count = 2: -0.4138613861386137
+Juvenile other offense count >= 3: 1.1009900990099013
+Prior conviction count = 0: -0.7069306930693114
+Prior conviction count = 1: -0.25940594059406086
+Prior conviction count = 2: 0.5267326732673265
+Prior conviction count >= 3: 2.1227722772277198
+Charge degree = felony: 1.2158415841584211
+Charge degree = misdemeanor: 0.46732673267326663
+Charge description = no charge: -1.2158415841584176
+Charge description = license issue: -0.3029702970297029
+Charge description = public disturbance: 0.6455445544554457
+Charge description = negligence: -0.08514851485148513
+Charge description = drug related: 1.0039603960396053
+Charge description = alcohol related: -1.5584158415841562
+Charge description = weapons related: 0.7920792079207923
+Charge description = evading arrest: 0.41782178217821786
+Charge description = nonviolent harm: 1.0891089108910894
+Charge description = theft/fraud/burglary: 1.2891089108910903
+Charge description = lewdness/prostitution: -0.2653465346534654
+Charge description = violent crime: -0.1267326732673233
+Age < 25: 0
+Age >= 25 and <=45: 0
+Age > 45: 0
+Gender = Female: 0
+Gender = Male: 0
+Race = Other: 0
+Race = Asian: 0
+Race = Native American: 0
+Race = Caucasian: 0
+Race = Hispanic: 0
+Race = African American: 0

@@ -28,7 +28,7 @@ class PerceptronModel:
     # Constants
 
     # Number of epochs to train the model
-    EPOCHS = 2000
+    EPOCHS = 100
 
     # Initial learning rate
     INITIAL_LEARNING_RATE = 10
