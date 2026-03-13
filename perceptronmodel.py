@@ -28,7 +28,7 @@ class PerceptronModel:
     # Constants
 
     # Number of epochs to train the model
-    EPOCHS = 100
+    EPOCHS = 1250
 
     # Initial learning rate
     INITIAL_LEARNING_RATE = 10
@@ -205,3 +205,4 @@ class PerceptronModel:
         for i in range(len(self.weights)):
             total += instance[i] * self.weights[i]
         return total
+
